@@ -1,0 +1,7 @@
+study,test,stat,df1,df2,p
+Ablation_A,t,2.042,30,,0.050
+Ablation_B,chi2,14.20,1,,0.000
+Ablation_C,t,1.50,20,,0.032
+Ablation_D,f,4.10,2,40,0.024
+Ablation_E,z,4.05,,,< .001
+Ablation_F,t,2.85,25,,0.009

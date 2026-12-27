@@ -1,0 +1,14 @@
+^statlint\.Rproj$
+^\.Rproj\.user$
+^\.github$
+^examples$
+^PROJECT_IDENTITY\.md$
+^README\.md$
+^LICENSE\.md$
+^CONTRIBUTING\.md$
+^CODE_OF_CONDUCT\.md$
+^SECURITY\.md$
+^CHANGELOG\.md$
+^ROADMAP\.md$
+^CITATION\.cff$
+^\.gitignore$

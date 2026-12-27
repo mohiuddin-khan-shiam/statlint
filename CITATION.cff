@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "statlint: Reproducible Statistical Reporting and Table Auditing in R"
+message: "If you use statlint in a research paper or benchmark audit, please cite it using this metadata."
+type: software
+authors:
+  - family-names: "Shiam"
+    given-names: "S. M. Mohiuddin Khan"
+version: "0.1.0"
+date-released: "2026-12-27"
+license: "MIT"
+keywords:
+  - r
+  - statistics
+  - reproducibility
+  - wilson-interval
+  - mcnemar
+  - apa
+  - benchmarking

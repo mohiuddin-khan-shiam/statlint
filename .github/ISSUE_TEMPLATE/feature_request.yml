@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new statistical audit or reporting helper.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Proposed Feature
+      description: Describe the statistical method, inputs, outputs, and primary reference.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Design Fit
+      options:
+        - label: Can be implemented using base R (`stats`/`utils`) only.

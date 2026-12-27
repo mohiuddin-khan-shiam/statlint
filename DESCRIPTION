@@ -1,0 +1,29 @@
+Package: statlint
+Type: Package
+Title: Reproducible Statistical Reporting and Table Auditing
+Version: 0.1.0
+Authors@R: person(
+    given = "S. M. Mohiuddin Khan",
+    family = "Shiam",
+    email = "mohiuddin.khan.shiam@gmail.com",
+    role = c("aut", "cre"),
+    comment = "Author and maintainer"
+  )
+Description: Zero-dependency statistical reporting and manuscript table-audit
+    utilities using only base R packages. Provides Wilson score confidence
+    intervals, Fisher exact and McNemar paired binary comparisons with effect
+    sizes, standardized mean difference (Cohen's d, Hedges' g, and Austin
+    covariate balance) helpers, p-value rounding and consistency auditing,
+    benchmark noise-floor and minimum detectable effect estimation, and
+    APA 7th, Markdown, and LaTeX booktabs table exporters.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: false
+Depends:
+    R (>= 4.0.0)
+Imports:
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

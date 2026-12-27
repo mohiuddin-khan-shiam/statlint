@@ -1,0 +1,23 @@
+name: Maintenance Check
+
+on:
+  schedule:
+    - cron: "23 4 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify package metadata files exist
+        run: |
+          test -f DESCRIPTION
+          test -f NAMESPACE
+          test -f LICENSE
+          test -f tests/testthat.R
+          echo "Metadata audit completed cleanly (read-only; no automated commits)."

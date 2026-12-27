@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a formula, edge-case, formatting, or documentation bug in statlint.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened vs. what you expected?
+    validations:
+      required: true
+  - type: textarea
+    id: reprex
+    attributes:
+      label: Minimal Reproducible Example (R)
+      render: r
+    validations:
+      required: true
+  - type: input
+    id: r_version
+    attributes:
+      label: R Version & OS
+      placeholder: "e.g., R 4.4.1 on Ubuntu 24.04"
